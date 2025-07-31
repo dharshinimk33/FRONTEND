@@ -1,0 +1,332 @@
+ <style>
+    .subscribe{
+        background-color: rgb(200, 0, 0);
+        color: white;
+        border:none;
+        height: 30px;
+        width: 105px;
+        border-radius: 2px;
+        cursor: pointer;
+        transition: capacity 0.15s;
+    }  
+    
+    .subscribe:hover{
+      
+        opacity:0.8;
+    }
+
+    .subscribe:active{
+        opacity:0.5;
+        background-color:dodgerblue;
+        
+    }
+
+    
+ 
+    
+    .join{
+        background-color: white;
+        color:rgb(54, 167, 227);
+        border-color: rgb(54, 167, 227);
+        border-style: solid;
+        border-width: 1px;
+        height: 30px;
+        width: 70px;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-left: 8px;
+        transition:background-color 1s;
+    } 
+
+
+    .join:hover{
+        background-color:rgb(54, 167, 227); 
+        color:white;
+    }
+
+    .join:active{
+        opacity: 0.7;
+    }
+
+
+
+
+    .tweet{
+        background-color: rgb(23, 210, 243);
+        color:rgb(242, 244, 245);
+        border-style: solid;
+        border-width: 1px;
+        padding-left: 20;
+        padding-right: 20px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        border-radius: 20px;
+        cursor: pointer;
+        margin-left: 8px;
+        border: none;
+        font-weight: bold;
+        font-size: 12px;
+        transition: box-shadow 0.7s;
+        
+    } 
+
+    .tweet:hover{
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+
+    }
+
+   
+
+
+
+
+    
+    
+    .uber{
+        background-color: black;
+        color:white;
+        height: 30px;
+        width: 100px;
+        border-width: 1px;
+        border-style: solid;
+        margin-left: 8px;
+        cursor: pointer;
+        transition:opacity 1s;
+    }
+
+    .uber:hover{
+        opacity:0.8;
+
+    }
+
+    .amazon{
+        background-color: rgb(255, 216, 20);
+        color:black;
+        height:30px;
+        width: 110px;
+        border-radius: 20px;
+        border-width: 0px;
+        cursor: pointer;
+        margin-left: 8px;
+        transition: background-color 1s;
+    }
+
+    .amazon:hover{
+        background-color: rgb(255, 251, 0);
+    }
+
+    
+
+    .github{
+        background-color: rgb(46, 164, 79);
+        color:white;
+        border-style: solid;
+        border-style: none;
+        height: 30px;
+        width:70px;
+        border-radius: 5px;
+        font-size: 13px;
+        cursor:pointer;
+        margin-left: 8px;
+        transition:box-shadow 1s;
+    }
+
+    .github:hover{
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+        opacity: 0.8;
+    }
+   
+
+    
+
+
+
+
+
+    .get{
+        background-color: rgb(121, 82, 179);
+        color:white;
+        height: 40px;
+        width:100px;
+        border-style: none;
+        border-radius: 3px;
+        cursor: pointer;
+        margin-top: 50px;
+        font-size: 15px;
+        cursor: pointer;
+        transition:opacity 0.5s ;
+    }
+
+    .get:hover{
+        opacity: 0.7;
+    }
+
+
+
+
+
+    .down{
+        background-color: rgb(255, 255, 255);
+        color:rgb(108, 117, 125);
+        height: 40px;
+        width:100px;
+        border-style:solid;
+        border-radius:3px;
+        border-width: 1px;
+        border-color:rgb(108, 117, 125);
+        cursor: pointer;
+        margin-top: 10px;
+        font-size:15px ;
+        margin-left:5px;
+        transition: background-color 2s;
+    }
+
+    .down:hover{
+        background-color: rgb(108, 117, 125);
+        color: rgb(255, 255, 255);
+
+    }
+
+
+
+
+    .apply{
+        background-color: rgb(10,102,194);
+        color:white;
+        height:40px;
+        width: 210px;
+        margin-top: 30px;
+        border-style: none;
+        font-size: 15px;
+        border-radius: 60px;
+        cursor: pointer;
+        transition: opacity 1s;
+    }
+
+    .apply:hover{
+        background-color: rgb(42, 42, 255);
+       
+    }
+
+
+    .save{
+        background-color: white;
+        color:rgb(10,102,194) ;
+        height:40px;
+        width:80px;
+        border-color:rgb(10,102,194) ;
+        border-style: solid;
+        border-width: 1px;
+        font-size: 15px;
+        border-radius: 50px;
+        margin-left: 5px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .save:hover{
+        background-color: rgb(185, 185, 249);
+        border-width:2px ;
+    }
+
+    a{
+        color: rgb(255, 0, 242);
+    }
+
+    a:active{
+        color: rgb(0, 0, 0);
+    }
+
+    h1{
+        color: black;
+
+    }
+
+    p{
+        color: rgb(69, 126, 12);
+        font-size: 20px;
+        font-weight: bold
+    }
+
+    h2{
+        font-size: 20px;
+        font-weight: normal;
+    }
+
+    .cart{
+        background-color: rgb(255,164,28);
+        color:black;
+        height:40px;
+        width:150px;
+        border-style: none;
+        border-radius:40px;
+        cursor: pointer;
+        transition: 0.15s;
+    }
+
+    .cart:hover{
+        background-color: rgb(255, 145, 0);
+        opacity: 0.8;
+    }
+
+
+    .buy{
+      background-color: rgba(214, 134, 134, 0.889);
+        color:black;
+        height:40px;
+        width:100px;
+        border-style: none;
+        border-radius:40px;
+        cursor: pointer;
+        transition: 0.6s;
+    }
+
+    .buy:active{
+        background-color: rgb(2, 255, 6);
+        
+      
+
+
+
+    
+    }
+
+        
+
+
+
+ </style>
+
+
+<button class="subscribe">SUBSCRIBE</button>
+<button class="join">JOIN</button>
+<button class="tweet">TWEET</button>
+<button class="uber">Request Now</button>
+<button class="amazon"> Add to cart</button>
+<button class="github">SIGN UP</button><br>
+<button class="get">Get started</button>
+<button class="down">Download</button><br>
+<button class="apply">Apply on company website</button>
+<button class="save">Save</button><br><br><br>
+
+<a href="https://www.amazon.in/?tag=msndeskstdin-21&ref=pd_sl_uf5y0erb9_b&adgrpid=1313918794655169&hvadid=82120154370368&hvnetw=o&hvqmt=b&hvbmt=bb&hvdev=c&hvlocint=&hvlocphy=157647&hvtargid=kwd-82121070085630:loc-90&hydadcr=5621_2377279&mcid=6ef438e9b4403f079fa2256dbea608d9"> Back to Amazon </a>
+<h1> Nike Black Running Shoes </h1>
+
+<p> $39-in stock </p>
+
+<h2> Free delivery tomorrow <h2>
+
+<button class="cart"> Add to Cart </button>
+<button class="buy"> Buy Now </button>
+
+
+
+
+
+
+
+
+
+
+
+

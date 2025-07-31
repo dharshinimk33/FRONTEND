@@ -1,0 +1,25 @@
+
+h1{
+    background-color: black;
+    color: beige;
+}
+
+
+.text{
+    background-color:blueviolet;
+    color: cornsilk;
+}
+
+
+#one{
+    background-color: darkgreen ;
+    color: mistyrose;
+}
+
+
+*{
+   
+    color: rgb(245, 23, 82);
+}
+    
+
